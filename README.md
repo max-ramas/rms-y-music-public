@@ -6,7 +6,7 @@
 
 # RMS Y Music
 
-**A light native Yandex Music player for Mac: «Моя волна», the catalog, books and podcasts, without a browser shell.**
+**A light native Yandex Music player for Mac: My Vibe («Моя волна»), the catalog, books and podcasts, without a browser shell.**
 
 [![Release](https://img.shields.io/github/v/release/max-ramas/rms-y-music-public?color=blue)](https://github.com/max-ramas/rms-y-music-public/releases/latest)
 ![Platform](https://img.shields.io/badge/macOS-14%2B-lightgrey?logo=apple)
@@ -25,8 +25,8 @@
 > This repository hosts **downloads, release notes and the license**. The source code is not published.
 
 <p align="center">
-  <img src="docs/images/wave.png" width="49%" alt="My Wave: cover, controls and the upcoming tracks">
-  <img src="docs/images/chart.png" width="49%" alt="The chart with the player bar at the bottom">
+  <img src="docs/images/wave-en.png" width="49%" alt="My Vibe: cover, controls and the upcoming tracks">
+  <img src="docs/images/chart-en.png" width="49%" alt="The chart with the player bar at the bottom">
 </p>
 
 ## Download
@@ -39,7 +39,7 @@ Free · Apple Silicon · macOS 14+ · about 3 MB · signed and notarized · [all
 
 </div>
 
-The interface is in Russian.
+The interface is in English and Russian.
 
 ## Why
 
@@ -52,13 +52,13 @@ The official app is heavy. This is one small Swift player: the wave can play for
 | CPU while playing | about 44% of one core | about 3% of one core |
 | Processes | 7 | 1 |
 
-<sub>Measured on 8 December 2026 on an M2 Pro, 16 GB, macOS 27.3, with «Моя волна» playing and the main window open. Memory is the sum over all processes of the app, CPU is the average over 1–2 minutes. The official client also does things this one does not, such as the animated wave screen. Your numbers may differ.</sub>
+<sub>Measured on 8 December 2026 on an M2 Pro, 16 GB, macOS 27.3, with My Vibe playing and the main window open. Memory is the sum over all processes of the app, CPU is the average over 1–2 minutes. The official client also does things this one does not, such as the animated wave screen. Your numbers may differ.</sub>
 
 ## Features
 
 ### Playing
 
-- «Моя волна» with mood, character and language settings, a wave from the current track, and an editable list of what comes next.
+- My Vibe with mood, character and language settings, a wave from the current track, and an editable list of what comes next.
 - Like and dislike; they go into your library.
 - Shuffle and repeat (list or one track) when playing from a list.
 - Lyrics that follow the song: the current line is highlighted, a click on a line seeks to it.
@@ -87,6 +87,7 @@ The official app is heavy. This is one small Swift player: the wave can play for
 ### On the Mac
 
 - A mini player in the menu bar.
+- English and Russian interface: follows the system language, or choose it in the app menu, the menu-bar menu or About.
 - Optionally, the title of a new track on screen: under the notch, at the bottom or in a corner, as a card or as outlined text like subtitles. Off by default.
 - Media keys and Now Playing. In the app: ⌘P play and pause, ⌘→ and ⌘← next and previous, ⌘L like, ⌘↑ and ⌘↓ volume.
 - Updates install from the app; the release signature, checksum and Developer ID are verified first.

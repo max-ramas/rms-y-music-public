@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-08
+
+### Added
+
+- English interface. It follows the system language; «Язык / Language» in the app menu, the menu-bar menu and About switches it without a restart. Station and genre names come from the service in the same language.
+
 ## [0.3.0] - 2026-12-08
 
 ### Added
@@ -102,6 +108,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The build is signed with Developer ID and a stable identifier, so Keychain does not ask for the token password on every build.
 
 [Unreleased]: #
+[0.4.0]: https://update.rms-ds.com/v1/rms-y-music/0.4.0/notes
 [0.3.0]: https://update.rms-ds.com/v1/rms-y-music/0.3.0/notes
 [0.2.1]: https://update.rms-ds.com/v1/rms-y-music/0.2.1/notes
 [0.2.0]: https://update.rms-ds.com/v1/rms-y-music/0.2.0/notes
