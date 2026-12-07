@@ -87,6 +87,7 @@ The official app is heavy. This is one small Swift player: the wave can play for
 ### On the Mac
 
 - A mini player in the menu bar.
+- The signed-in account at the bottom of the sidebar, with switching and sign out.
 - English and Russian interface: follows the system language, or choose it in the app menu, the menu-bar menu or About.
 - Optionally, the title of a new track on screen: under the notch, at the bottom or in a corner, as a card or as outlined text like subtitles. Off by default.
 - Media keys and Now Playing. In the app: ⌘P play and pause, ⌘→ and ⌘← next and previous, ⌘L like, ⌘↑ and ⌘↓ volume.

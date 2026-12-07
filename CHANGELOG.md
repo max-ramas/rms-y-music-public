@@ -8,6 +8,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-08
+
+### Added
+
+- The account is shown at the bottom of the sidebar: name, login and Plus subscription, with «Сменить аккаунт…» and «Выйти…».
+
+### Fixed
+
+- Signing in again no longer returns to the previous account by itself: the sign-in page keeps no cookies.
+
 ## [0.4.0] - 2026-12-08
 
 ### Added
@@ -108,6 +118,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The build is signed with Developer ID and a stable identifier, so Keychain does not ask for the token password on every build.
 
 [Unreleased]: #
+[0.4.1]: https://update.rms-ds.com/v1/rms-y-music/0.4.1/notes
 [0.4.0]: https://update.rms-ds.com/v1/rms-y-music/0.4.0/notes
 [0.3.0]: https://update.rms-ds.com/v1/rms-y-music/0.3.0/notes
 [0.2.1]: https://update.rms-ds.com/v1/rms-y-music/0.2.1/notes
