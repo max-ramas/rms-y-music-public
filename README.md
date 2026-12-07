@@ -45,6 +45,15 @@ The interface is in Russian.
 
 The official app is heavy. This is one small Swift player: the wave can play for hours, the window behaves like an ordinary macOS app, and everything you use daily is one click away.
 
+| | Official client 5.130.1 | RMS Y Music 0.3.0 |
+|---|---|---|
+| Size on disk | 327 MB | 6 MB |
+| Memory while playing | about 650 MB | about 80 MB |
+| CPU while playing | about 44% of one core | about 3% of one core |
+| Processes | 7 | 1 |
+
+<sub>Measured on 8 December 2026 on an M2 Pro, 16 GB, macOS 27.3, with «Моя волна» playing and the main window open. Memory is the sum over all processes of the app, CPU is the average over 1–2 minutes. The official client also does things this one does not, such as the animated wave screen. Your numbers may differ.</sub>
+
 ## Features
 
 ### Playing
