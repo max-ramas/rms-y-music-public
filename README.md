@@ -24,6 +24,11 @@
 
 > This repository hosts **downloads, release notes and the license**. The source code is not published.
 
+<p align="center">
+  <img src="docs/images/wave.png" width="49%" alt="My Wave: cover, controls and the upcoming tracks">
+  <img src="docs/images/chart.png" width="49%" alt="The chart with the player bar at the bottom">
+</p>
+
 ## Download
 
 <div align="center">
