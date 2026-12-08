@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-09
+
+### Fixed
+
+- After sleep or a few network drops the player could stop for good until restarted. Now it keeps the current track, retries while the network comes back, and takes a fresh stream link after waking.
+
 ## [0.4.1] - 2026-12-08
 
 ### Added
@@ -118,6 +124,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The build is signed with Developer ID and a stable identifier, so Keychain does not ask for the token password on every build.
 
 [Unreleased]: #
+[0.4.2]: https://update.rms-ds.com/v1/rms-y-music/0.4.2/notes
 [0.4.1]: https://update.rms-ds.com/v1/rms-y-music/0.4.1/notes
 [0.4.0]: https://update.rms-ds.com/v1/rms-y-music/0.4.0/notes
 [0.3.0]: https://update.rms-ds.com/v1/rms-y-music/0.3.0/notes
