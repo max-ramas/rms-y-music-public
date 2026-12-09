@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-09
+
+### Changed
+
+- When the window is closed the app now lives only in the menu bar: the Dock icon goes away, and the window (with the icon) comes back from the menu bar item. Before, the icon stayed in the Dock but clicking it did nothing.
+
 ## [0.4.2] - 2026-12-09
 
 ### Fixed
